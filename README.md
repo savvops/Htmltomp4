@@ -8,13 +8,14 @@ No screen recording, no dropped frames, and no cloud upload queues. Instead of r
 
 ---
 
-## 🖥️ Want the One-Click Windows Desktop App?
+## 🖥️ Windows Desktop App (free, open source)
 
-If you prefer a native GUI with **bundled Chromium + FFmpeg** (zero Node.js or PATH setup), visual batch queues, encoder diagnostics, and 4K/60fps presets:
+Prefer a native GUI with **bundled Chromium + FFmpeg** (zero Node.js or PATH setup), visual batch queues, encoder diagnostics, and 4K/60fps presets? The desktop app is free now: grab a free license key to unlock unlimited conversions, batch rendering, and 4K/8K. The CLI in this repo is MIT licensed, and the desktop source publish is in progress.
 
-- **[Download the Free Windows Trial (10 renders)](https://htmltomp4.com/?utm_source=github&utm_medium=readme&utm_campaign=oss_cli)**
-- **[Get HTMLtoMP4 Desktop Pro — CAD $19 one-time license](https://htmltomp4.com/pricing/?utm_source=github&utm_medium=readme&utm_campaign=oss_cli)** (unlimited conversions, batch rendering, 4K/8K, 3-machine activation, no subscription)
+- **[Get a free Pro key](https://savvops.gumroad.com/l/htmltomp4-pro)** (CAD $0, pay what you want)
 - Need ready-to-render animations? Browse 140+ copy-paste effects on **[HTMLHub.org](https://htmlhub.org/?utm_source=github&utm_medium=readme&utm_campaign=oss_cli)**.
+
+Support is best-effort via [GitHub Issues](https://github.com/savvops/Htmltomp4/issues). Please include your OS, GPU, the command or preset you used, and the render log.
 
 ---
 
@@ -31,32 +32,18 @@ If you prefer a native GUI with **bundled Chromium + FFmpeg** (zero Node.js or P
 
 ## 🚀 Quick Start (CLI)
 
-### 1. Run via `npx` or Install Globally
+### 1. Install
 
-Requires **Node.js 18+**:
+Install from npm (requires **Node.js 18+**):
 
 ```bash
-# Run directly without installing
-npx htmltomp4 your-animation.html --duration 5
-
-# Or install globally
 npm install -g htmltomp4
-htmltomp4 your-animation.html --duration 5
 ```
 
-*(Puppeteer automatically downloads a compatible Chromium binary, and `ffmpeg-static` provides a fallback FFmpeg binary if `ffmpeg` is not on your system `PATH`.)*
-
-### 2. Render an Animation
+Or skip the install and run it directly:
 
 ```bash
-# Render a 5-second 1080p@30fps MP4
-npx htmltomp4 animation.html --duration 5
-
-# Render at 4K 60fps
-npx htmltomp4 animation.html --width 3840 --height 2160 --fps 60 --duration 5
-
-# Render an entire folder of .html files in parallel
-npx htmltomp4 --inputDir ./my-animations --outputDir ./videos --parallel 2 --duration 4
+npx htmltomp4 --help
 ```
 
 Prefer working from source? Clone the repository instead:
@@ -65,8 +52,26 @@ Prefer working from source? Clone the repository instead:
 git clone https://github.com/savvops/Htmltomp4.git
 cd Htmltomp4
 npm install
+```
 
-# Run the included examples:
+*(Puppeteer automatically downloads a compatible Chromium binary, and `ffmpeg-static` provides a fallback FFmpeg binary if `ffmpeg` is not on your system `PATH`.)*
+
+### 2. Render an Animation
+
+```bash
+# Render a 5-second 1080p@30fps MP4
+htmltomp4 your-animation.html --duration 5
+
+# Render at 4K 60fps
+htmltomp4 your-animation.html --width 3840 --height 2160 --fps 60 --duration 5
+
+# Render an entire folder of .html files in parallel
+htmltomp4 --inputDir ./my-animations --outputDir ./videos --parallel 2 --duration 4
+```
+
+Working from a clone? Try the included examples:
+
+```bash
 node cli.js examples/css_animation.html --duration 5
 node cli.js examples/canvas_particles.html --width 3840 --height 2160 --fps 60 --duration 5
 ```

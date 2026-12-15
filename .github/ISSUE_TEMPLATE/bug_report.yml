@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a rendering or desktop app problem
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Support is best-effort. Reports with the render log attached get looked at first.
+  - type: input
+    id: os
+    attributes:
+      label: OS and version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU and driver version
+      placeholder: RTX 3060, driver 566.36
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: htmltomp4 version (CLI or desktop app)
+      placeholder: CLI 1.2.1 / Desktop Pro latest
+    validations:
+      required: true
+  - type: dropdown
+    id: input-type
+    attributes:
+      label: Input type
+      options:
+        - Local HTML file
+        - URL
+        - Desktop app preset
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Exact command or desktop preset used
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected vs actual result
+    validations:
+      required: true
+  - type: textarea
+    id: render-log
+    attributes:
+      label: Full render log
+      description: Paste the complete log output, not a screenshot of part of it.
+    validations:
+      required: true
