@@ -10,9 +10,9 @@ No screen recording, no dropped frames, and no cloud upload queues. Instead of r
 
 ## 🖥️ Windows Desktop App (free, open source)
 
-Prefer a native GUI with **bundled Chromium + FFmpeg** (zero Node.js or PATH setup), visual batch queues, encoder diagnostics, and 4K/60fps presets? The desktop app is free now: grab a free license key to unlock unlimited conversions, batch rendering, and 4K/8K. The CLI in this repo is MIT licensed, and the desktop source publish is in progress.
+Prefer a native GUI with **bundled Chromium + FFmpeg** (zero Node.js or PATH setup), visual batch queues, encoder diagnostics, and 4K/60fps presets? The desktop app is free now, one version with everything unlocked: unlimited conversions, batch rendering, and 4K/8K. No trial, no license key, no activation. The CLI in this repo is MIT licensed, and the desktop source publish is in progress.
 
-- **[Get a free Pro key](https://savvops.gumroad.com/l/htmltomp4-pro)** (CAD $0, pay what you want)
+- **[Download the free desktop app](https://savvops.gumroad.com/l/htmltomp4)** (CAD $0, pay what you want)
 - Need ready-to-render animations? Browse 140+ copy-paste effects on **[HTMLHub.org](https://htmlhub.org/?utm_source=github&utm_medium=readme&utm_campaign=oss_cli)**.
 
 Support is best-effort via [GitHub Issues](https://github.com/savvops/Htmltomp4/issues). Please include your OS, GPU, the command or preset you used, and the render log.
